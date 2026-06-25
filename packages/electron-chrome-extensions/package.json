@@ -6,7 +6,7 @@
 	"license": "GPL-3.0-only",
 	"author": "Samuel Maddock <sam@samuelmaddock.com>",
 	"contributors": [
-		"André Victor <contact@andredezzy.com>"
+		"Kenta"
 	],
 	"repository": "https://github.com/samuelmaddock/electron-browser-shell",
 	"main": "./dist/cjs/index.js",

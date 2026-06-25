@@ -89,8 +89,8 @@ Output lands in `apps/veil/release/`.
 
 ## Security
 
-Report vulnerabilities to contact@andredezzy.com.
+Please report vulnerabilities through the project's issue tracker.
 
-[GPL-3.0](LICENSE) © [André Victor](https://github.com/andredezzy)
+[GPL-3.0](LICENSE) © Kenta
 
 Pane bundles a fork of [electron-chrome-extensions](https://github.com/samuelmaddock/electron-browser-shell) by Samuel Maddock (GPL-3.0), so Pane is distributed under GPL-3.0.
